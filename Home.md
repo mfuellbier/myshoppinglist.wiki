@@ -1,3 +1,5 @@
 Welcome to the myshoppinglist wiki!
 
-[Click here for Features-Wiki](https://github.com/mfuellbier/myshoppinglist/wiki/Features)
+[Features-Wiki](https://github.com/mfuellbier/myshoppinglist/wiki/Features)
+
+[Mockup-Wiki](https://github.com/mfuellbier/myshoppinglist/wiki/Mockup)
